@@ -1,0 +1,1273 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-09T09:38:36.409Z",
+  "superAdmin": {
+    "name": "System Owner",
+    "username": "superadmin",
+    "passwordHash": "",
+    "email": ""
+  },
+  "schools": [
+    {
+      "id": "sch_main",
+      "name": "MARANATHA GIRLS ACADEMY",
+      "code": "MGA",
+      "centreNumber": "1154",
+      "motto": "Meliora Sequamur",
+      "address": "",
+      "district": "",
+      "email": "",
+      "phone": "",
+      "headteacher": "Mr Aaron Banda",
+      "logo": "/assets/aistudio/328116092_907923070401851_3416066785277071652_n_fc49b1da.jpg",
+      "stamp": "",
+      "signature": "",
+      "primary": "#0F2D52",
+      "secondary": "#D4AF37",
+      "status": "active",
+      "createdAt": "2026-12-09T09:38:36.409Z",
+      "limits": {
+        "students": 1500,
+        "teachers": 80,
+        "storage": 500,
+        "years": 4
+      },
+      "admin": {
+        "name": "School Administrator",
+        "username": "admin",
+        "passwordHash": "",
+        "email": "grangermtambo44@gmail.com"
+      },
+      "settings": {
+        "academicYear": "2026/2027",
+        "term": "Term 1",
+        "examType": "Mid-Term",
+        "examName": "Mid-Term Examination",
+        "contactLine": "Add your address and phone in Portal settings",
+        "passMark": 40,
+        "minPasses": 6,
+        "pointsCap": 40,
+        "grading": [
+          {
+            "grade": 1,
+            "min": 80,
+            "max": 100,
+            "points": 1,
+            "label": "Excellent"
+          },
+          {
+            "grade": 2,
+            "min": 75,
+            "max": 79,
+            "points": 2,
+            "label": "Very good"
+          },
+          {
+            "grade": 3,
+            "min": 70,
+            "max": 74,
+            "points": 3,
+            "label": "Very good"
+          },
+          {
+            "grade": 4,
+            "min": 60,
+            "max": 69,
+            "points": 4,
+            "label": "Good"
+          },
+          {
+            "grade": 5,
+            "min": 50,
+            "max": 59,
+            "points": 5,
+            "label": "Satisfactory"
+          },
+          {
+            "grade": 6,
+            "min": 45,
+            "max": 49,
+            "points": 6,
+            "label": "Fair"
+          },
+          {
+            "grade": 7,
+            "min": 40,
+            "max": 44,
+            "points": 7,
+            "label": "Pass"
+          },
+          {
+            "grade": 8,
+            "min": 35,
+            "max": 39,
+            "points": 8,
+            "label": "Weak"
+          },
+          {
+            "grade": 9,
+            "min": 0,
+            "max": 34,
+            "points": 9,
+            "label": "Fail"
+          }
+        ],
+        "passwordNeverExpires": true,
+        "showStamp": true,
+        "showSignature": true,
+        "theme": "light"
+      }
+    }
+  ],
+  "schoolData": {
+    "sch_main": {
+      "classes": [
+        {
+          "id": "cls_form1a",
+          "name": "Form 1A",
+          "level": 1,
+          "stream": "A",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_agriculture",
+            "sub_biology",
+            "sub_bibleknowledge",
+            "sub_geography",
+            "sub_history",
+            "sub_businessstudie",
+            "sub_computerstudie"
+          ]
+        },
+        {
+          "id": "cls_form1b",
+          "name": "Form 1B",
+          "level": 1,
+          "stream": "B",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_agriculture",
+            "sub_biology",
+            "sub_bibleknowledge",
+            "sub_geography",
+            "sub_history",
+            "sub_businessstudie",
+            "sub_computerstudie"
+          ]
+        },
+        {
+          "id": "cls_form2a",
+          "name": "Form 2A",
+          "level": 2,
+          "stream": "A",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_agriculture",
+            "sub_biology",
+            "sub_bibleknowledge",
+            "sub_geography",
+            "sub_history",
+            "sub_businessstudie",
+            "sub_computerstudie"
+          ]
+        },
+        {
+          "id": "cls_form2b",
+          "name": "Form 2B",
+          "level": 2,
+          "stream": "B",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_agriculture",
+            "sub_biology",
+            "sub_bibleknowledge",
+            "sub_geography",
+            "sub_history",
+            "sub_businessstudie",
+            "sub_computerstudie"
+          ]
+        },
+        {
+          "id": "cls_form3a",
+          "name": "Form 3A",
+          "level": 3,
+          "stream": "A",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_biology",
+            "sub_chemistry",
+            "sub_physics",
+            "sub_geography",
+            "sub_agriculture",
+            "sub_bibleknowledge",
+            "sub_rme"
+          ]
+        },
+        {
+          "id": "cls_form4a",
+          "name": "Form 4A",
+          "level": 4,
+          "stream": "A",
+          "teacherId": "",
+          "subjects": [
+            "sub_english",
+            "sub_chichewa",
+            "sub_mathematics",
+            "sub_biology",
+            "sub_chemistry",
+            "sub_physics",
+            "sub_geography",
+            "sub_history",
+            "sub_businessstudie",
+            "sub_computerstudie"
+          ]
+        }
+      ],
+      "subjects": [
+        {
+          "id": "sub_agriculture",
+          "name": "Agriculture",
+          "code": "AGR"
+        },
+        {
+          "id": "sub_biology",
+          "name": "Biology",
+          "code": "BIO"
+        },
+        {
+          "id": "sub_bibleknowledge",
+          "name": "Bible Knowledge",
+          "code": "BIB"
+        },
+        {
+          "id": "sub_businessstudie",
+          "name": "Business Studies",
+          "code": "BUS"
+        },
+        {
+          "id": "sub_chichewa",
+          "name": "Chichewa",
+          "code": "CHI"
+        },
+        {
+          "id": "sub_chemistry",
+          "name": "Chemistry",
+          "code": "CHE"
+        },
+        {
+          "id": "sub_computerstudie",
+          "name": "Computer Studies",
+          "code": "COM"
+        },
+        {
+          "id": "sub_english",
+          "name": "English",
+          "code": "ENG"
+        },
+        {
+          "id": "sub_geography",
+          "name": "Geography",
+          "code": "GEO"
+        },
+        {
+          "id": "sub_history",
+          "name": "History",
+          "code": "HIS"
+        },
+        {
+          "id": "sub_french",
+          "name": "French",
+          "code": "FRE"
+        },
+        {
+          "id": "sub_mathematics",
+          "name": "Mathematics",
+          "code": "MAT"
+        },
+        {
+          "id": "sub_additionalmath",
+          "name": "Additional Mathematics",
+          "code": "ADD"
+        },
+        {
+          "id": "sub_physics",
+          "name": "Physics",
+          "code": "PHY"
+        },
+        {
+          "id": "sub_rme",
+          "name": "RME",
+          "code": "RME"
+        }
+      ],
+      "students": [
+        {
+          "id": "stu_demo_0993278993",
+          "admNo": "SCH/001",
+          "examNo": "1001C",
+          "name": "CHIKONDI PHIRI",
+          "gender": "F",
+          "dob": "2011-04-18",
+          "classId": "cls_form1a",
+          "stream": "A",
+          "parentName": "Mr. Godfrey Phiri",
+          "parentPhone": "0993278993",
+          "parentEmail": "gphiri.guardian@gmail.com",
+          "photo": "",
+          "status": "active",
+          "archived": false,
+          "credentials": {
+            "username": "1001C",
+            "passwordHash": "0ae323e530381b95b9aee3f38ffa9474:19239a58b589c26acbeacf897114faf81886191043415aec2040a627488b080f663ff47a70956c9dd52b1143a016ca686772b574a6b87550a563a04cd3c4de14",
+            "active": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "stu_demo_1002",
+          "admNo": "SCH/002",
+          "examNo": "1002T",
+          "name": "TAMANDANI BANDA",
+          "gender": "M",
+          "dob": "2011-06-12",
+          "classId": "cls_form1a",
+          "stream": "A",
+          "parentName": "Mrs. Martha Banda",
+          "parentPhone": "0888123456",
+          "parentEmail": "",
+          "photo": "",
+          "status": "active",
+          "archived": false,
+          "credentials": {
+            "username": "1002T",
+            "passwordHash": "08f2b3a0d777d0a56152c2c3651fd494:e14a88e492c874883364c00325a18cd167051ae4efc45eadfedbb6b6b7003d660199419c4c8142902455ec9edfd3b37fc4bd33b09d0461e6741e9a44a399fbc7",
+            "active": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "stu_demo_1003",
+          "admNo": "SCH/003",
+          "examNo": "1003C",
+          "name": "CHISOMO KACHALE",
+          "gender": "F",
+          "dob": "2011-06-12",
+          "classId": "cls_form1a",
+          "stream": "A",
+          "parentName": "Mr. Emmanuel Kachale",
+          "parentPhone": "0999234567",
+          "parentEmail": "",
+          "photo": "",
+          "status": "active",
+          "archived": false,
+          "credentials": {
+            "username": "1003C",
+            "passwordHash": "c858cc3a4e3fd92cec2b8726c09a9a81:9af1329844fcbf9aa898e677279d4f5dfbe32e358bb21c99a3990199e31668b659e5fd8b14f6c5368988aac75ee4360f9f51a08b5bb8643fb0b8f30f3e98dda8",
+            "active": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "stu_demo_1004",
+          "admNo": "SCH/004",
+          "examNo": "1004B",
+          "name": "BLESSINGS MHANGO",
+          "gender": "M",
+          "dob": "2011-06-12",
+          "classId": "cls_form1a",
+          "stream": "A",
+          "parentName": "Mr. Patrick Mhango",
+          "parentPhone": "0884345678",
+          "parentEmail": "",
+          "photo": "",
+          "status": "active",
+          "archived": false,
+          "credentials": {
+            "username": "1004B",
+            "passwordHash": "b407e250ad8a03b7582410899c7f7408:ec30e347e7bfee823b341bcea2a6dc52913a1161a5873adc6e766b765c985952a9d72d918abc430a697838f854b0f7ce0176f15bbaeb2ac25531755c08d865ea",
+            "active": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "stu_demo_1005",
+          "admNo": "SCH/005",
+          "examNo": "1005F",
+          "name": "FAITH CHIRWA",
+          "gender": "F",
+          "dob": "2011-06-12",
+          "classId": "cls_form1a",
+          "stream": "A",
+          "parentName": "Mrs. Rachel Chirwa",
+          "parentPhone": "0991456789",
+          "parentEmail": "",
+          "photo": "",
+          "status": "active",
+          "archived": false,
+          "credentials": {
+            "username": "1005F",
+            "passwordHash": "aa846b30e3b441a60a9c7f126aa30652:a6abdc8f71015bbe0ab13cb1f0863da4ddbbfa7193286bbae1de944b5a13271238470e6bf4a1f6a08210fe060fc5e0a93d1296f167ec6d156427550faf530e03",
+            "active": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        }
+      ],
+      "teachers": [],
+      "parents": [
+        {
+          "id": "par_demo_0993278993",
+          "name": "Mr. Godfrey Phiri",
+          "studentId": "stu_demo_0993278993",
+          "phone": "0993278993",
+          "username": "p1001",
+          "passwordHash": "5fd355103447ebdfad34897a2f4bb430:126d7a040ad564598f18d7afb7c4b2c0594eb651466a7d054258e86513a676191e36057254ec5f9a5674808fd190438bbd1ec07122cb047a2a68d3c708d7eac5",
+          "active": true,
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "par_stu_demo_1002",
+          "name": "Mrs. Martha Banda",
+          "studentId": "stu_demo_1002",
+          "phone": "0888123456",
+          "username": "p1002",
+          "passwordHash": "d37a8fcfee277a97acb8d456d832dcba:f27955a3db6ed5049610b82c0d6cd50fbeb083c0688042cc5d68c79ee6e9e849b87b557a7e522b40ae530a28b5e6750bec58012d4da840358c40ab74c8ded3d9",
+          "active": true,
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "par_stu_demo_1003",
+          "name": "Mr. Emmanuel Kachale",
+          "studentId": "stu_demo_1003",
+          "phone": "0999234567",
+          "username": "p1003",
+          "passwordHash": "a4b96af9905a36d7f820f2c4eaed3359:0e77ae77f37ad7c935020f0c46ee43b3724c93127e303d0d6a94b1b81ae60f4b8a78f9b7ad85b86ac3239bfb99dce66d19aa3de8ff74fb8bc2e4c1c6d4eb6c69",
+          "active": true,
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "par_stu_demo_1004",
+          "name": "Mr. Patrick Mhango",
+          "studentId": "stu_demo_1004",
+          "phone": "0884345678",
+          "username": "p1004",
+          "passwordHash": "d0f978b5ba43596a09a990f6119c4731:d2f1651971594dc2f1e07d6936342ab4a78a3e2ab7a46ee9d0971e08b40d1e82eb8306aef54ba28d32344d4b11763c6098e6e52f556f9c0630a9339268025173",
+          "active": true,
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "par_stu_demo_1005",
+          "name": "Mrs. Rachel Chirwa",
+          "studentId": "stu_demo_1005",
+          "phone": "0991456789",
+          "username": "p1005",
+          "passwordHash": "587adc9aec6f45f04c3c6ca951825ff7:21bcb97163b044ce4f0413e3940c38b6783545501a795ff57867d17eb72e51802c04d94c123b2b80eda88dbd72baac392d380a17a6d5e51ddc45ee58b3644592",
+          "active": true,
+          "createdAt": "2026-12-09T12:51:28.884Z"
+        }
+      ],
+      "marks": [
+        {
+          "id": "m_stu_demo_0993278993_sub_english",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_english",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 84,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_mathematics",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_mathematics",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 88,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_biology",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_biology",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 82,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_computerstudie",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_computerstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 92,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_bibleknowledge",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_bibleknowledge",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 85,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_geography",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_geography",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 81,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_agriculture",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_agriculture",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 78,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_businessstudie",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_businessstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 79,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_chichewa",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_chichewa",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 76,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_0993278993_sub_history",
+          "studentId": "stu_demo_0993278993",
+          "subjectId": "sub_history",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 73,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_english",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_english",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 76,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_mathematics",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_mathematics",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 80,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_biology",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_biology",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 74,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_computerstudie",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_computerstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 84,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_bibleknowledge",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_bibleknowledge",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 78,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_geography",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_geography",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 72,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_agriculture",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_agriculture",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 70,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_businessstudie",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_businessstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 71,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_chichewa",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_chichewa",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 68,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1002_sub_history",
+          "studentId": "stu_demo_1002",
+          "subjectId": "sub_history",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 69,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_english",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_english",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 72,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_mathematics",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_mathematics",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 75,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_biology",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_biology",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 68,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_computerstudie",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_computerstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 79,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_bibleknowledge",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_bibleknowledge",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 74,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_geography",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_geography",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 65,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_agriculture",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_agriculture",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 64,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_businessstudie",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_businessstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 66,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_chichewa",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_chichewa",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 65,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1003_sub_history",
+          "studentId": "stu_demo_1003",
+          "subjectId": "sub_history",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 67,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_english",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_english",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 66,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_mathematics",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_mathematics",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 68,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_biology",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_biology",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 62,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_computerstudie",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_computerstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 70,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_bibleknowledge",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_bibleknowledge",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 67,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_geography",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_geography",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 58,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_agriculture",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_agriculture",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 60,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_businessstudie",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_businessstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 62,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_chichewa",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_chichewa",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 64,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1004_sub_history",
+          "studentId": "stu_demo_1004",
+          "subjectId": "sub_history",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 59,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_english",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_english",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 60,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_mathematics",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_mathematics",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 58,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_biology",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_biology",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 56,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_computerstudie",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_computerstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 64,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_bibleknowledge",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_bibleknowledge",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 61,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_geography",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_geography",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 54,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_agriculture",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_agriculture",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 55,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_businessstudie",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_businessstudie",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 57,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_chichewa",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_chichewa",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 59,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        },
+        {
+          "id": "m_stu_demo_1005_sub_history",
+          "studentId": "stu_demo_1005",
+          "subjectId": "sub_history",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "score": 54,
+          "updatedAt": "2026-12-09T12:51:28.884Z"
+        }
+      ],
+      "reportCards": [
+        {
+          "id": "rc_stu_demo_0993278993_Term_1_20262027",
+          "studentId": "stu_demo_0993278993",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "examName": "Mid-Term Examination",
+          "position": 1,
+          "of": 5,
+          "points": 6,
+          "status": "published",
+          "remarks": {
+            "teacher": "An exceptionally brilliant and consistent performance across all subjects. Keep up the dedication, Chikondi!",
+            "head": "Outstanding academic achievement! Chikondi has demonstrated exemplary discipline and academic excellence.",
+            "edited": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z",
+          "publishedAt": "2026-12-09T12:51:28.884Z",
+          "lastSentToParentsAt": "2026-12-09T12:51:28.884Z",
+          "generatedBy": "School Administrator"
+        },
+        {
+          "id": "rc_stu_demo_1002_Term_1_20262027",
+          "studentId": "stu_demo_1002",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "examName": "Mid-Term Examination",
+          "position": 2,
+          "of": 5,
+          "points": 11,
+          "status": "published",
+          "remarks": {
+            "teacher": "Very good effort. Can aim for position 1 with more focus in Languages.",
+            "head": "Good effort this term. Strive for higher performance next term.",
+            "edited": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z",
+          "publishedAt": "2026-12-09T12:51:28.884Z",
+          "lastSentToParentsAt": "2026-12-09T12:51:28.884Z",
+          "generatedBy": "School Administrator"
+        },
+        {
+          "id": "rc_stu_demo_1003_Term_1_20262027",
+          "studentId": "stu_demo_1003",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "examName": "Mid-Term Examination",
+          "position": 3,
+          "of": 5,
+          "points": 14,
+          "status": "published",
+          "remarks": {
+            "teacher": "Good performance. Consistent and well disciplined.",
+            "head": "Good effort this term. Strive for higher performance next term.",
+            "edited": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z",
+          "publishedAt": "2026-12-09T12:51:28.884Z",
+          "lastSentToParentsAt": "2026-12-09T12:51:28.884Z",
+          "generatedBy": "School Administrator"
+        },
+        {
+          "id": "rc_stu_demo_1004_Term_1_20262027",
+          "studentId": "stu_demo_1004",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "examName": "Mid-Term Examination",
+          "position": 4,
+          "of": 5,
+          "points": 18,
+          "status": "published",
+          "remarks": {
+            "teacher": "Satisfactory work. Put more effort in Sciences and Geography.",
+            "head": "Good effort this term. Strive for higher performance next term.",
+            "edited": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z",
+          "publishedAt": "2026-12-09T12:51:28.884Z",
+          "lastSentToParentsAt": "2026-12-09T12:51:28.884Z",
+          "generatedBy": "School Administrator"
+        },
+        {
+          "id": "rc_stu_demo_1005_Term_1_20262027",
+          "studentId": "stu_demo_1005",
+          "classId": "cls_form1a",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "examName": "Mid-Term Examination",
+          "position": 5,
+          "of": 5,
+          "points": 22,
+          "status": "published",
+          "remarks": {
+            "teacher": "Fair attempt. Regular revision will improve scores next term.",
+            "head": "Good effort this term. Strive for higher performance next term.",
+            "edited": true
+          },
+          "createdAt": "2026-12-09T12:51:28.884Z",
+          "publishedAt": "2026-12-09T12:51:28.884Z",
+          "lastSentToParentsAt": "2026-12-09T12:51:28.884Z",
+          "generatedBy": "School Administrator"
+        }
+      ],
+      "resources": [],
+      "audit": [
+        {
+          "id": "a_mxhmzu8aa7a0x",
+          "at": "2026-12-10T14:12:55.883Z",
+          "by": "School Administrator",
+          "role": "admin",
+          "action": "Google sign-in (Administrator)",
+          "detail": "grangermtambo44@gmail.com"
+        },
+        {
+          "id": "a_mxfxr7cq8u85u",
+          "at": "2026-12-09T09:38:36.409Z",
+          "by": "System",
+          "role": "system",
+          "action": "School portal created",
+          "detail": "Empty portal ready for setup"
+        }
+      ],
+      "backups": [],
+      "assignments": [],
+      "counters": {
+        "adm": 5
+      },
+      "dispatches": [
+        {
+          "id": "dsp_demo_1796820689467",
+          "at": "2026-12-09T12:51:28.884Z",
+          "by": "School Administrator",
+          "term": "Term 1",
+          "year": "2026/2027",
+          "examType": "Mid-Term",
+          "classId": "cls_form1a",
+          "className": "Form 1A",
+          "totalPublished": 5,
+          "emailedCount": 1,
+          "webhookCount": 0,
+          "portalNotifiedCount": 5,
+          "missingContactCount": 0,
+          "recipients": [
+            {
+              "studentId": "stu_demo_0993278993",
+              "studentName": "CHIKONDI PHIRI",
+              "className": "Form 1A",
+              "parentName": "Mr. Godfrey Phiri",
+              "parentPhone": "0993278993",
+              "parentEmail": "gphiri.guardian@gmail.com",
+              "positionText": "1/5",
+              "points": 6,
+              "average": 81.8,
+              "award": "JCE (Qualified)",
+              "message": "🎓 *Your School Name*\n📋 *Official Exam Report* (Mid-Term Examination, Term 1 2026/2027)\n\n👤 *Student:* CHIKONDI PHIRI\n🏫 *Class:* Form 1A (Adm: SCH/001)\n🏆 *Position:* 1/5 | *Points:* 6 | *Average:* 81.8%\n🎖️ *Award:* JCE (Qualified)\n📚 *Subjects:* COM 92% (1), MAT 88% (1), BIB 85% (1), ENG 84% (1), BIO 82% (1), GEO 81% (1), BUS 79% (2), AGR 78% (2), CHI 76% (2), HIS 73% (3)\n💬 *Teacher Remark:* An exceptionally brilliant and consistent performance across all subjects. Keep up the dedication, Chikondi!\n\n🔗 View full signed report card on the school portal.",
+              "channel": "email+portal",
+              "deliveryStatus": "delivered",
+              "deliveryNote": "Delivered to portal inbox & parent contact"
+            },
+            {
+              "studentId": "stu_demo_1002",
+              "studentName": "TAMANDANI BANDA",
+              "className": "Form 1A",
+              "parentName": "Mrs. Martha Banda",
+              "parentPhone": "0888123456",
+              "parentEmail": "",
+              "positionText": "2/5",
+              "points": 11,
+              "average": 74,
+              "award": "JCE (Qualified)",
+              "message": "Official Exam Report for TAMANDANI BANDA: Position 2/5, Points: 11.",
+              "channel": "portal",
+              "deliveryStatus": "delivered",
+              "deliveryNote": "Delivered to portal inbox"
+            },
+            {
+              "studentId": "stu_demo_1003",
+              "studentName": "CHISOMO KACHALE",
+              "className": "Form 1A",
+              "parentName": "Mr. Emmanuel Kachale",
+              "parentPhone": "0999234567",
+              "parentEmail": "",
+              "positionText": "3/5",
+              "points": 14,
+              "average": 69,
+              "award": "JCE (Qualified)",
+              "message": "Official Exam Report for CHISOMO KACHALE: Position 3/5, Points: 14.",
+              "channel": "portal",
+              "deliveryStatus": "delivered",
+              "deliveryNote": "Delivered to portal inbox"
+            },
+            {
+              "studentId": "stu_demo_1004",
+              "studentName": "BLESSINGS MHANGO",
+              "className": "Form 1A",
+              "parentName": "Mr. Patrick Mhango",
+              "parentPhone": "0884345678",
+              "parentEmail": "",
+              "positionText": "4/5",
+              "points": 18,
+              "average": 64,
+              "award": "JCE (Qualified)",
+              "message": "Official Exam Report for BLESSINGS MHANGO: Position 4/5, Points: 18.",
+              "channel": "portal",
+              "deliveryStatus": "delivered",
+              "deliveryNote": "Delivered to portal inbox"
+            },
+            {
+              "studentId": "stu_demo_1005",
+              "studentName": "FAITH CHIRWA",
+              "className": "Form 1A",
+              "parentName": "Mrs. Rachel Chirwa",
+              "parentPhone": "0991456789",
+              "parentEmail": "",
+              "positionText": "5/5",
+              "points": 22,
+              "average": 59,
+              "award": "JCE (Qualified)",
+              "message": "Official Exam Report for FAITH CHIRWA: Position 5/5, Points: 22.",
+              "channel": "portal",
+              "deliveryStatus": "delivered",
+              "deliveryNote": "Delivered to portal inbox"
+            }
+          ]
+        }
+      ],
+      "parentNotifications": []
+    }
+  },
+  "activeSchoolId": "sch_main"
+}

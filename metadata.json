@@ -1,0 +1,6 @@
+{
+  "name": "Student Information System",
+  "description": "School results portal: enrolment, marks, best-six points, rankings, and printable report cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
